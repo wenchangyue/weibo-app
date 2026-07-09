@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[22016,["/weibo-app/_next/static/chunks/01xlw8hd842-c.js","/weibo-app/_next/static/chunks/0d3shmwh5_nmn.js","/weibo-app/_next/static/chunks/0ka051yepewro.js"],""]
+3:I[97367,["/weibo-app/_next/static/chunks/01xlw8hd842-c.js","/weibo-app/_next/static/chunks/0d3shmwh5_nmn.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"callback-page","children":["$","section",null,{"className":"callback-panel","aria-labelledby":"revoke-title","children":[["$","p",null,{"className":"eyebrow","children":"岳医生科普 OAuth"}],["$","h1",null,{"id":"revoke-title","children":"微博授权已撤销"}],["$","p",null,{"children":"应用将不再使用已撤销的 access token。再次使用微博接口前，需要由运营者本人重新完成授权。"}],["$","$L2",null,{"className":"primary-link","href":"/","children":"返回应用说明"}]]}]}],[["$","script","script-0",{"src":"/weibo-app/_next/static/chunks/0ka051yepewro.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"IsrnPSCyALOWl_jdvy3BT"}
+5:null
