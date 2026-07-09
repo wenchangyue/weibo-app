@@ -44,6 +44,10 @@ test("server-renders the privacy and OAuth callback routes", async () => {
   const callbackResponse = await render("/oauth/callback/?code=test&state=test");
   assert.equal(callbackResponse.status, 200);
   assert.match(await callbackResponse.text(), /正在完成微博授权/);
+
+  const revokeResponse = await render("/oauth/revoke/");
+  assert.equal(revokeResponse.status, 200);
+  assert.match(await revokeResponse.text(), /微博授权已撤销/);
 });
 
 test("ships final assets without the starter preview", async () => {
